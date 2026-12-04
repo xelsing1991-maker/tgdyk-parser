@@ -1,0 +1,15 @@
+/output/
+/logs/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.xlsx
+*.rar
+*.zip
+.env
+.env.*
